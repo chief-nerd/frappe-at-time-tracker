@@ -13,7 +13,7 @@ Austrian-compliant time tracking for Frappe/ERPNext v15.
 ## Installation
 
 ```bash
-bench get-app https://github.com/mimirio-com/frappe-at-time-tracker
+bench get-app https://github.com/chief-nerd/frappe-at-time-tracker
 bench --site [your-site] install-app frappe_at_time_tracker
 ```
 
