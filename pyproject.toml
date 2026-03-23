@@ -1,0 +1,21 @@
+[project]
+name = "frappe_at_time_tracker"
+authors = [{ name = "Mimirio", email = "dev@mimirio.com" }]
+description = "Austrian Time Tracking plugin for Frappe/ERPNext v15 with auto-breaks, auto-logoff, and bulk editing."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.flit.module]
+name = "frappe_at_time_tracker"
+
+[tool.bench.dev-dependencies]
+
+[project.urls]
+Homepage = "https://github.com/mimirio-com/frappe-at-time-tracker"
+Repository = "https://github.com/mimirio-com/frappe-at-time-tracker.git"

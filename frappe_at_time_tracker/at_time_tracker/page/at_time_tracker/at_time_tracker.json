@@ -1,0 +1,27 @@
+{
+ "content": null,
+ "creation": "2026-03-23 10:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "module": "At Time Tracker",
+ "modified": "2026-03-23 10:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "at-time-tracker",
+ "owner": "Administrator",
+ "page_name": "at-time-tracker",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Employee"
+  },
+  {
+   "role": "HR Manager"
+  }
+ ],
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "Austrian Time Tracker"
+}
